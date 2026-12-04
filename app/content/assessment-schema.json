@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "sections": [
+    {"id":"contract","title":"Coaching agreement","description":"How this coach should work with you.","questions":[
+      {"id":"success_90","type":"longtext","label":"If coaching worked over the next 90 days, what would be visibly different?"},
+      {"id":"priority","type":"choice","label":"What should be prioritized first?","options":["Cash-flow stability","Motivation and routines","Work and income","Avoidance and overwhelm","Clarifying direction","Help me choose"]},
+      {"id":"style","type":"multi","label":"Choose up to three coaching qualities.","options":["Warm and reflective","Direct and challenging","Analytical and structured","Practical and action-focused","Curious and exploratory","Brief and low-friction"]},
+      {"id":"challenge","type":"longtext","label":"What would you like the coach to challenge rather than simply accept?"},
+      {"id":"reminder_style","type":"longtext","label":"What would make a reminder supportive rather than irritating?"}
+    ]},
+    {"id":"context","title":"Life context","description":"Behavior only makes sense in context.","questions":[
+      {"id":"household","type":"longtext","label":"Who shares your household or depends on your decisions?"},
+      {"id":"housing","type":"choice","label":"Housing situation","options":["Renting","Mortgage","Owned outright","Family/other","Temporary or uncertain"]},
+      {"id":"work","type":"longtext","label":"What is your work and income situation, and how stable does it feel?"},
+      {"id":"constraints","type":"longtext","label":"What health, caregiving, time, cultural, or practical constraints should be respected?"},
+      {"id":"support","type":"longtext","label":"Who or what already helps you recover, decide, or follow through?"}
+    ]},
+    {"id":"financial","title":"Financial picture","description":"Use estimates. Never enter passwords, account numbers, or identity documents.","questions":[
+      {"id":"income","type":"number","label":"Monthly take-home income (₪)"},
+      {"id":"essentials","type":"number","label":"Monthly essentials: housing, food, utilities, transport, health, dependents (₪)"},
+      {"id":"flexible","type":"number","label":"Monthly flexible/discretionary spending (₪)"},
+      {"id":"savings","type":"number","label":"Accessible savings/buffer (₪)"},
+      {"id":"debts","type":"longtext","label":"Debts: type, approximate balance, interest, minimum payment, missed payments."},
+      {"id":"overdue","type":"longtext","label":"Any overdue bills, taxes, rent/mortgage, utilities, or legal deadlines?"},
+      {"id":"money_pattern","type":"longtext","label":"What usually happens between getting paid and reaching the end of the month?"},
+      {"id":"financial_goal","type":"longtext","label":"What financial outcome would create the most freedom or safety?"}
+    ]},
+    {"id":"behavior","title":"Motivation and behavior","description":"We map loops; we do not label character.","questions":[
+      {"id":"tried","type":"longtext","label":"What have you tried before, and what happened?"},
+      {"id":"avoidance","type":"longtext","label":"When you avoid an important task, what happens just before and just after?"},
+      {"id":"energy","type":"longtext","label":"When are you most capable of focused action? When least capable?"},
+      {"id":"strengths","type":"longtext","label":"What evidence shows that you can follow through when conditions are right?"},
+      {"id":"confidence","type":"scale","label":"Confidence that you can take one useful step this week (0–10)","min":0,"max":10},
+      {"id":"why_now","type":"longtext","label":"Why does change matter now, in your own words?"}
+    ]},
+    {"id":"who5","title":"WHO-5 well-being baseline","description":"Over the past two weeks. This is a well-being measure, not a diagnosis.","questions":[
+      {"id":"who5_1","type":"scale","label":"I have felt cheerful and in good spirits.","min":0,"max":5},
+      {"id":"who5_2","type":"scale","label":"I have felt calm and relaxed.","min":0,"max":5},
+      {"id":"who5_3","type":"scale","label":"I have felt active and vigorous.","min":0,"max":5},
+      {"id":"who5_4","type":"scale","label":"I woke up feeling fresh and rested.","min":0,"max":5},
+      {"id":"who5_5","type":"scale","label":"My daily life has been filled with things that interest me.","min":0,"max":5}
+    ]},
+    {"id":"cfpb","title":"Financial well-being baseline","description":"CFPB scale items. Use this as a trend measure, not a financial suitability assessment.","questions":[
+      {"id":"cfpb_1","type":"choice","label":"I could handle a major unexpected expense.","options":["Completely","Very well","Somewhat","Very little","Not at all"]},
+      {"id":"cfpb_2","type":"choice","label":"I am securing my financial future.","options":["Completely","Very well","Somewhat","Very little","Not at all"]},
+      {"id":"cfpb_3","type":"choice","label":"Because of my money situation, I feel like I will never have the things I want in life.","options":["Completely","Very well","Somewhat","Very little","Not at all"]},
+      {"id":"cfpb_4","type":"choice","label":"I can enjoy life because of the way I’m managing my money.","options":["Completely","Very well","Somewhat","Very little","Not at all"]},
+      {"id":"cfpb_5","type":"choice","label":"I am just getting by financially.","options":["Completely","Very well","Somewhat","Very little","Not at all"]},
+      {"id":"cfpb_6","type":"choice","label":"I am concerned that the money I have or will save won’t last.","options":["Completely","Very well","Somewhat","Very little","Not at all"]},
+      {"id":"cfpb_7","type":"choice","label":"Giving a gift for a wedding, birthday or other occasion would put a strain on my finances for the month.","options":["Always","Often","Sometimes","Rarely","Never"]},
+      {"id":"cfpb_8","type":"choice","label":"I have money left over at the end of the month.","options":["Always","Often","Sometimes","Rarely","Never"]},
+      {"id":"cfpb_9","type":"choice","label":"I am behind with my finances.","options":["Always","Often","Sometimes","Rarely","Never"]},
+      {"id":"cfpb_10","type":"choice","label":"My finances control my life.","options":["Always","Often","Sometimes","Rarely","Never"]}
+    ]}
+  ]
+}
