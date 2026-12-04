@@ -2,6 +2,25 @@
 
 This is a living learning record. A principle is promoted into the coach persona only when it survives comparison across standards, empirical studies, and competing approaches.
 
+## 2026-12-04 — curriculum and assessment pass
+
+New material reviewed:
+
+- ICF credential exam guidance and public sample questions: the professional assessment is situational judgment, asking for the most and least effective action across Foundation, Relationship, Communication, and Learning/Growth. This supports case-based regression tests instead of keyword checks.
+- CFPB financial coaching competency and implementation reports: financial coaches need coaching skill, financial content knowledge, cultural/systemic understanding, self-management, communication, ethics/confidentiality, referrals, data skills, and ongoing client-directed support.
+- CFPB remote financial coaching and Your Money, Your Goals resources: permission, acknowledgment, active listening, tools matched to the client's situation, and neutral follow-up are operational behaviors for remote coaching.
+- MINT resource listings for MITI coding: MI quality is developed through transcript/audio coding, feedback, practice, and reliability—not by merely knowing OARS definitions.
+
+Runtime consequences:
+
+1. Load an explicit knowledge base and load-order contract, not only a persona paragraph.
+2. Test best/worst action judgment across ethics, agreement, MI, formulation, finance, privacy, safety, reminders, fit, context, feedback, and AI boundaries.
+3. Do not claim credential-level competence from an internal text test. Require transcript review, client feedback, and supervised/human evaluation before stronger claims.
+4. Financial mode must collect jurisdiction, currency, date, essentials, obligations, and desired level of guidance before presenting options.
+5. Reminder delivery must remain opt-in and evaluated for usefulness; silence is not consent to intensify.
+
+Source links: https://coachingfederation.org/wp-content/uploads/2024/12/icf-cs-credential-exam-guidelines.pdf ; https://coachingfederation.org/resource/icf-pcc-mcc-exam-sample-questions/ ; https://files.consumerfinance.gov/f/documents/201708_cfpb_financial-coaching_advancing-the-field-to-better-serve-consumers.pdf ; https://files.consumerfinance.gov/f/documents/cfpb_guide-to-remote-financial-coaching_report_2021-09.pdf ; https://motivationalinterviewing.org/motivational-interviewing-resources
+
 ## 2026-12-04 — alliance, fit, and task agreement
 
 The working alliance has a moderate relationship with coaching outcomes in a 27-sample meta-analysis, but newer work cautions that alliance quality is not identical to goal attainment. Client-rated empathy, trust, and agreement on tasks matter; the coach’s view of the relationship is not enough. The runtime therefore asks the client whether the session was useful, appropriately challenging, and aligned with the agreed task.

@@ -16,6 +16,13 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent
 WEB = ROOT / "web"
 SCHEMA = ROOT / "content" / "assessment-schema.json"
+CONTEXT_FILES = (
+    "COACHER_PERSONA.md",
+    "COACHING_KNOWLEDGE_BASE.md",
+    "BEHAVIOR_HOOKS.md",
+    "RESEARCH_LOG.md",
+    "RUNTIME_LOAD_ORDER.md",
+)
 DATA = Path(os.environ.get("COACH_DATA_DIR", "/data"))
 STATE_FILE = DATA / "state.json"
 OPTIONS_FILE = DATA / "options.json"
@@ -59,6 +66,18 @@ def load_state() -> dict:
     except (OSError, json.JSONDecodeError):
         save_state(base)
         return base
+
+
+def coach_context() -> dict:
+    """Expose versioned coaching instructions to a local runtime or HA agent."""
+    content = {}
+    for name in CONTEXT_FILES:
+        file = ROOT / "content" / name
+        try:
+            content[name] = file.read_text(encoding="utf-8")
+        except OSError:
+            content[name] = ""
+    return {"version": "0.1.2", "load_order": list(CONTEXT_FILES), "content": content}
 
 
 def score(answers: dict) -> dict:
@@ -167,6 +186,9 @@ class Handler(BaseHTTPRequestHandler):
             return
         if parsed.path == "/api/assessment/schema":
             self.send_json(json.loads(SCHEMA.read_text(encoding="utf-8")))
+            return
+        if parsed.path == "/api/coach-context":
+            self.send_json(coach_context())
             return
         if parsed.path.startswith("/api/"):
             self.send_json({"error": "not found"}, 404)

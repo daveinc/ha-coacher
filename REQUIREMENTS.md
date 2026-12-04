@@ -1,6 +1,6 @@
 # HA Coacher requirements and roadmap
 
-## Delivered in 0.1.1
+## Delivered in 0.1.2
 
 - Home Assistant app metadata and multi-architecture build configuration.
 - Ingress web UI on port 8099.
@@ -11,6 +11,9 @@
 - Home Assistant notification-service bridge for phone reminders.
 - Home Assistant conversation API bridge with a local fallback prompt.
 - Bundled evidence boundary and runtime coaching manual.
+- Expanded coaching knowledge base with method-selection rules, financial-coaching competencies, safety/privacy boundaries, fit, and reflective supervision.
+- Fresh-runtime load-order contract and `/api/coach-context` endpoint.
+- Original 18-case situational-judgment regression suite plus a transparent self-assessment record.
 
 ## Next engineering work
 
