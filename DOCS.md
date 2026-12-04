@@ -20,6 +20,8 @@ Reminder text should be neutral. Do not include account numbers, balances, passw
 
 When `conversation_agent_id` is configured, messages from the Talk tab are sent to Home Assistant’s conversation API. If it is not configured, the app records the message and returns a local coaching prompt rather than pretending to be an AI coach.
 
+For the best conversation behavior, configure the selected Home Assistant conversation/LLM agent with the contents of `app/content/COACHER_PERSONA.md` as its system instructions. The add-on stores the research and persona contract so the runtime has a versioned source of truth.
+
 ## Data and boundaries
 
 State is stored at `/data/state.json`, which Home Assistant persists for the app. The app does not move money, contact creditors, diagnose, or provide regulated investment advice. WHO-5 and CFPB scores are trend measures, not diagnoses or financial suitability assessments.
