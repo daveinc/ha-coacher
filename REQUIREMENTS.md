@@ -1,6 +1,6 @@
 # HA Coacher requirements and roadmap
 
-## Delivered in 0.1.0
+## Delivered in 0.1.1
 
 - Home Assistant app metadata and multi-architecture build configuration.
 - Ingress web UI on port 8099.
