@@ -60,3 +60,10 @@ Home Assistant supplies durable runtime, identity, notifications, schedules, and
 
 Implement Phase 1’s state migration, reminder reliability, and HA sensors/services before adding more visual polish. The app must first be dependable, private, and interruptible; intelligence should be layered on top of that foundation.
 
+## Ongoing learning backlog
+
+- Load `BEHAVIOR_HOOKS.md` in the runtime and expose hook outcomes in the self-audit log.
+- Add a research-log entry and regression tests whenever a coaching rule changes.
+- Add explicit anti-sycophancy, anti-dependency, and coach-correction evaluation cases.
+- Review the persona against new coaching, behavior-change, financial-coaching, and AI-safety evidence before each major release.
+
